@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="DDTest(failed)">
+    <groups>
+      <run>
+        <include name="DDTJson"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="rahulshettyacademy.tests.DataDrivenTesting">
+        <methods>
+          <include name="tearDown"/>
+          <include name="SubmitOrderDDTTest3"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- rahulshettyacademy.tests.DataDrivenTesting -->
+    </classes>
+  </test> <!-- DDTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

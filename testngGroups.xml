@@ -1,0 +1,20 @@
+<suite name="Suite">
+	<groups>
+		<run>
+			<include name="ErrorHandling" />
+		</run>
+	</groups>
+	<test thread-count="5" name="SubmitOrderTest">
+		<classes>
+			<class name="rahulshettyacademy.tests.SubmitOrder" />
+		</classes>
+	</test> <!--
+	Test -->
+	<test thread-count="5" name="ErrorValidationsTest">
+		<classes>
+			<class name="rahulshettyacademy.tests.ErrorValidations" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

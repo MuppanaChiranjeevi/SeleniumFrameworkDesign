@@ -1,0 +1,15 @@
+<suite name="Suite">
+	<groups>
+		<run>
+			<!--<include name="DDT" />-->s
+			<!--<include name="DDTHashMap" />-->
+			<include name="DDTJson" />
+		</run>
+	</groups>
+	<test thread-count="5" name="DDTest">
+		<classes>
+			<class name="rahulshettyacademy.tests.DataDrivenTesting" />
+		</classes>
+	</test> 
+</suite> 
+
