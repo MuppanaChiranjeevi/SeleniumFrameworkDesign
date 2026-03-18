@@ -1,0 +1,11 @@
+Open a terminal or command prompt and navigate to the folder where jenkins.war is saved.
+Run Jenkins from the WAR file:- java -jar jenkins.war
+initialAdminPassword:- 2d09abe0694643398c56b11ce5c4f6c4
+
+Run Jenkins on a different port:- java -jar jenkins.war --httpPort=9090
+
+Press Ctrl + C in the terminal where Jenkins is running.
+
+test -P"$Profile" -Dbrowser="$browserName"
+ 
+test -PRegression -Dbrowser=Chrome -Dheadless=true

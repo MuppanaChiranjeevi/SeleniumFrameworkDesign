@@ -1,20 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]">
-  <test thread-count="5" name="DDTest(failed)">
-    <groups>
-      <run>
-        <include name="DDTJson"/>
-      </run>
-    </groups>
+  <listeners>
+    <listener class-name="rahulshettyacademy.testcomponents.TestListeners"/>
+  </listeners>
+  <test thread-count="5" name="ErrorValidationsTest(failed)">
     <classes>
-      <class name="rahulshettyacademy.tests.DataDrivenTesting">
+      <class name="rahulshettyacademy.tests.ErrorValidations">
         <methods>
+          <include name="validateInvalidLoginTest"/>
           <include name="tearDown"/>
-          <include name="SubmitOrderDDTTest3"/>
           <include name="setUp"/>
         </methods>
-      </class> <!-- rahulshettyacademy.tests.DataDrivenTesting -->
+      </class> <!-- rahulshettyacademy.tests.ErrorValidations -->
     </classes>
-  </test> <!-- DDTest(failed) -->
+  </test> <!-- ErrorValidationsTest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

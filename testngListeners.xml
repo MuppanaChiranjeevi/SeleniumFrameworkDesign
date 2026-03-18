@@ -1,0 +1,19 @@
+<suite name="Suite">
+
+  <listeners>
+    <listener class-name="rahulshettyacademy.testcomponents.TestListeners"/>
+  </listeners>
+
+  <test thread-count="5" name="SubmitOrderTest">
+    <classes>
+      <class name="rahulshettyacademy.tests.SubmitOrder"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="ErrorValidationsTest">
+    <classes>
+      <class name="rahulshettyacademy.tests.ErrorValidations"/>
+    </classes>
+  </test>
+
+</suite>
